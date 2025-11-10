@@ -1,0 +1,39 @@
+
+    body {
+        padding-top: 56px;
+        font-family: "Comic Relief", system-ui;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+     section {
+        padding: 60px 0;
+    }
+    .hero-section {
+        background-color: #f8f9fa;
+        padding: 100px 0;
+    }
+    .card {
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        transition: transform 0.2s;
+    }
+    .card:hover {
+        transform: translateY(-8px);
+    }
+    .navbar, .footer {
+        background-color:rgb(116, 220, 180);
+    }
+    .navbar a, .footer a {
+        color: white;
+    }
+    .btn-rosa {
+        background-color: #db5e9d;
+        color: white;
+    }
+    .btn-rosa:hover {
+        background-color: #ff9fcf;
+        color: white;
+    }
+    .corIcon{
+        color: #f5e876;
+    }
