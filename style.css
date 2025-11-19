@@ -37,3 +37,6 @@
     .corIcon{
         color: #f5e876;
     }
+    img, .btn{
+        margin: 10px;
+    }
